@@ -1,0 +1,73 @@
+1️⃣ What is the importance of data visualization?
+
+Answer:
+Data visualization helps transform raw data into meaningful insights using charts and graphs. It allows stakeholders to understand trends, patterns, and outliers at a glance, improving decision-making and communication. It also makes complex data easier to interpret and act upon.
+
+2️⃣ When do you use a pie chart vs a bar chart?
+
+Answer:
+
+Pie Chart: Used to show parts of a whole, such as percentage distribution (e.g., market share by brand). Best for comparing fewer categories (3–6).
+
+Bar Chart: Used to compare quantities across different categories (e.g., sales by region or product). It’s clearer when there are many categories or when precise comparisons are needed.
+
+3️⃣ How do you make visualizations more engaging?
+
+Answer:
+
+Use interactive filters and slicers to let users explore data.
+
+Apply consistent color schemes and meaningful icons.
+
+Add tooltips, drill-throughs, and hover effects.
+
+Use KPIs and cards to highlight key numbers.
+
+Ensure clear titles, labels, and context for every chart.
+
+4️⃣ What is data storytelling?
+
+Answer:
+Data storytelling is the process of combining data, visuals, and narrative to communicate insights effectively. It gives meaning to numbers by linking them to a storyline that explains what happened, why it happened, and what should be done next.
+
+5️⃣ How do you avoid misleading visualizations?
+
+Answer:
+
+Use appropriate scales (don’t truncate axes).
+
+Avoid distorted visuals like 3D effects that exaggerate values.
+
+Represent data proportionally and accurately.
+
+Always label axes and data points clearly.
+
+Keep the visualization simple, relevant, and fact-based.
+
+6️⃣ What are best practices in dashboard design?
+
+Answer:
+
+Keep the design clean, consistent, and minimalistic.
+
+Use KPIs and summaries at the top (executive view).
+
+Apply consistent color coding (e.g., green = profit, red = loss).
+
+Include filters and slicers for interactivity.
+
+Prioritize important visuals on top-left (eye tracking pattern).
+
+Ensure fast performance and mobile-friendly layouts.
+
+7️⃣ What tools have you used for visualization?
+
+Answer:
+
+Power BI – For dashboards, DAX measures, and real-time data visualization.
+
+Tableau – For advanced storytelling and interactive visuals.
+
+Excel – For quick visual summaries and pivot charts.
+
+Python (Matplotlib, Seaborn, Plotly) – For custom or programmatic visualization.
